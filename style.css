@@ -1,0 +1,23 @@
+*{
+    background-color: rgb(237, 12, 12);
+    margin: 0;
+    padding: 0;
+}
+.test{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-content: center;
+    align-items: center;
+}
+.yo{
+    background: white;
+    width: 500px;
+    height: 500px;
+}
+
+@media (max-width:300px) {
+          .yo{
+            background-color: aqua;
+          }
+}
